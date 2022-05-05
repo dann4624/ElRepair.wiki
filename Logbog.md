@@ -1,5 +1,4 @@
 # Uge 1
-
 ## Onsdag 30. Marts 2022
 - General Setup
 - Database, 
